@@ -1,0 +1,192 @@
+[
+  {
+    "ts_code":"600519.SH",
+    "name":"",
+    "total_score":88.0,
+    "action":"BUY",
+    "target_weight":0.1,
+    "fundamental_score":33.0,
+    "trend_score":30.0,
+    "position_score":25.0,
+    "risk_penalty":0.0,
+    "reasons":"上升趋势回踩均线 | ROE表现优异 | 产品毛利高",
+    "close":1486.6,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"000538.SZ",
+    "name":"",
+    "total_score":78.0,
+    "action":"BUY",
+    "target_weight":0.1,
+    "fundamental_score":20.0,
+    "trend_score":30.0,
+    "position_score":28.0,
+    "risk_penalty":0.0,
+    "reasons":"上升趋势回踩均线 | 财务结构健康",
+    "close":56.5,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"000333.SZ",
+    "name":"",
+    "total_score":69.0,
+    "action":"BUY",
+    "target_weight":0.1,
+    "fundamental_score":19.0,
+    "trend_score":25.0,
+    "position_score":25.0,
+    "risk_penalty":0.0,
+    "reasons":"上升趋势回踩均线",
+    "close":79.05,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"603259.SH",
+    "name":"",
+    "total_score":68.0,
+    "action":"HOLD",
+    "target_weight":0.05,
+    "fundamental_score":33.0,
+    "trend_score":30.0,
+    "position_score":15.0,
+    "risk_penalty":-10.0,
+    "reasons":"产品毛利高 | 财务结构健康",
+    "close":101.91,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"300750.SZ",
+    "name":"",
+    "total_score":68.0,
+    "action":"BUY",
+    "target_weight":0.1,
+    "fundamental_score":23.0,
+    "trend_score":25.0,
+    "position_score":20.0,
+    "risk_penalty":0.0,
+    "reasons":"上升趋势回踩均线",
+    "close":375.87,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"600276.SH",
+    "name":"",
+    "total_score":67.0,
+    "action":"SELL",
+    "target_weight":0.0,
+    "fundamental_score":29.0,
+    "trend_score":10.0,
+    "position_score":28.0,
+    "risk_penalty":0.0,
+    "reasons":"MACD动能增强 | 趋势转弱跌破均线 | 产品毛利高 | 财务结构健康",
+    "close":58.23,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"601899.SH",
+    "name":"",
+    "total_score":65.0,
+    "action":"HOLD",
+    "target_weight":0.05,
+    "fundamental_score":27.0,
+    "trend_score":20.0,
+    "position_score":18.0,
+    "risk_penalty":0.0,
+    "reasons":"ROE表现优异",
+    "close":37.78,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"002415.SZ",
+    "name":"",
+    "total_score":63.0,
+    "action":"HOLD",
+    "target_weight":0.05,
+    "fundamental_score":25.0,
+    "trend_score":20.0,
+    "position_score":18.0,
+    "risk_penalty":0.0,
+    "reasons":"产品毛利高 | 财务结构健康",
+    "close":32.38,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"601066.SH",
+    "name":"",
+    "total_score":62.0,
+    "action":"HOLD",
+    "target_weight":0.05,
+    "fundamental_score":24.0,
+    "trend_score":10.0,
+    "position_score":28.0,
+    "risk_penalty":0.0,
+    "reasons":"产品毛利高",
+    "close":24.02,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"300124.SZ",
+    "name":"",
+    "total_score":62.0,
+    "action":"BUY",
+    "target_weight":0.1,
+    "fundamental_score":29.0,
+    "trend_score":15.0,
+    "position_score":28.0,
+    "risk_penalty":-10.0,
+    "reasons":"上升趋势回踩均线 | 产品毛利高",
+    "close":75.12,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  }
+]

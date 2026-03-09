@@ -1,0 +1,12 @@
+/* 股票选股工具样式 */
+.ant-layout-header {
+  line-height: normal;
+}
+
+.ant-table-row {
+  cursor: pointer;
+}
+
+.ant-table-row:hover {
+  background-color: #fafafa;
+}

@@ -1,0 +1,11 @@
+﻿ts_code,name,total_score,action,target_weight,fundamental_score,trend_score,position_score,risk_penalty,reasons,close,is_partial,tradable,risk_flags,fallback_action
+601318.SH,,43.0,BUY,0.1,0.0,15.0,28.0,-0.0,基本面数据缺失(降权) | 上升趋势回踩均线 | 财务数据获取失败(Partial Mode),67.4,True,True,[],
+600519.SH,,40.0,BUY,0.1,0.0,25.0,15.0,-0.0,基本面数据缺失(降权) | MACD动能增强 | 财务数据获取失败(Partial Mode),1525.0,True,True,[],
+600900.SH,,38.0,SELL,0.0,0.0,10.0,28.0,-0.0,基本面数据缺失(降权) | MACD动能增强 | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode),26.38,True,True,[],
+300750.SZ,,35.0,SELL,0.0,0.0,10.0,25.0,-0.0,基本面数据缺失(降权) | MACD动能增强 | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode),365.03,True,True,[],
+601166.SH,,30.0,HOLD,0.05,0.0,0.0,30.0,-0.0,基本面数据缺失(降权) | 财务数据获取失败(Partial Mode),19.18,True,True,[],
+000858.SZ,,28.0,SELL,0.0,0.0,10.0,28.0,-10.0,基本面数据缺失(降权) | MACD动能增强 | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode),108.52,True,True,[],
+000001.SZ,,28.0,SELL,0.0,0.0,0.0,28.0,-0.0,基本面数据缺失(降权) | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode),10.97,True,True,[],
+002594.SZ,,20.0,HOLD,0.05,0.0,0.0,30.0,-10.0,基本面数据缺失(降权) | 财务数据获取失败(Partial Mode),89.14,True,True,[],
+300760.SZ,,18.0,SELL,0.0,0.0,0.0,28.0,-10.0,基本面数据缺失(降权) | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode),192.66,True,True,[],
+600036.SH,,0.0,SELL,0.0,7.0,0.0,0.0,0.0,平均毛利率(0.0%)低于阈值(10.0%) | 资产负债率(89.9%)过高 | 基本面未达标,39.01,False,True,[],

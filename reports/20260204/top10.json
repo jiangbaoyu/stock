@@ -1,0 +1,192 @@
+[
+  {
+    "ts_code":"601318.SH",
+    "name":"",
+    "total_score":43.0,
+    "action":"BUY",
+    "target_weight":0.1,
+    "fundamental_score":0.0,
+    "trend_score":15.0,
+    "position_score":28.0,
+    "risk_penalty":0.0,
+    "reasons":"基本面数据缺失(降权) | 上升趋势回踩均线 | 财务数据获取失败(Partial Mode)",
+    "close":67.4,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"600519.SH",
+    "name":"",
+    "total_score":40.0,
+    "action":"BUY",
+    "target_weight":0.1,
+    "fundamental_score":0.0,
+    "trend_score":25.0,
+    "position_score":15.0,
+    "risk_penalty":0.0,
+    "reasons":"基本面数据缺失(降权) | MACD动能增强 | 财务数据获取失败(Partial Mode)",
+    "close":1525.0,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"600900.SH",
+    "name":"",
+    "total_score":38.0,
+    "action":"SELL",
+    "target_weight":0.0,
+    "fundamental_score":0.0,
+    "trend_score":10.0,
+    "position_score":28.0,
+    "risk_penalty":0.0,
+    "reasons":"基本面数据缺失(降权) | MACD动能增强 | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode)",
+    "close":26.38,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"300750.SZ",
+    "name":"",
+    "total_score":35.0,
+    "action":"SELL",
+    "target_weight":0.0,
+    "fundamental_score":0.0,
+    "trend_score":10.0,
+    "position_score":25.0,
+    "risk_penalty":0.0,
+    "reasons":"基本面数据缺失(降权) | MACD动能增强 | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode)",
+    "close":365.03,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"601166.SH",
+    "name":"",
+    "total_score":30.0,
+    "action":"HOLD",
+    "target_weight":0.05,
+    "fundamental_score":0.0,
+    "trend_score":0.0,
+    "position_score":30.0,
+    "risk_penalty":0.0,
+    "reasons":"基本面数据缺失(降权) | 财务数据获取失败(Partial Mode)",
+    "close":19.18,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"000858.SZ",
+    "name":"",
+    "total_score":28.0,
+    "action":"SELL",
+    "target_weight":0.0,
+    "fundamental_score":0.0,
+    "trend_score":10.0,
+    "position_score":28.0,
+    "risk_penalty":-10.0,
+    "reasons":"基本面数据缺失(降权) | MACD动能增强 | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode)",
+    "close":108.52,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"000001.SZ",
+    "name":"",
+    "total_score":28.0,
+    "action":"SELL",
+    "target_weight":0.0,
+    "fundamental_score":0.0,
+    "trend_score":0.0,
+    "position_score":28.0,
+    "risk_penalty":0.0,
+    "reasons":"基本面数据缺失(降权) | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode)",
+    "close":10.97,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"002594.SZ",
+    "name":"",
+    "total_score":20.0,
+    "action":"HOLD",
+    "target_weight":0.05,
+    "fundamental_score":0.0,
+    "trend_score":0.0,
+    "position_score":30.0,
+    "risk_penalty":-10.0,
+    "reasons":"基本面数据缺失(降权) | 财务数据获取失败(Partial Mode)",
+    "close":89.14,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"300760.SZ",
+    "name":"",
+    "total_score":18.0,
+    "action":"SELL",
+    "target_weight":0.0,
+    "fundamental_score":0.0,
+    "trend_score":0.0,
+    "position_score":28.0,
+    "risk_penalty":-10.0,
+    "reasons":"基本面数据缺失(降权) | 趋势转弱跌破均线 | 财务数据获取失败(Partial Mode)",
+    "close":192.66,
+    "is_partial":true,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  },
+  {
+    "ts_code":"600036.SH",
+    "name":"",
+    "total_score":0.0,
+    "action":"SELL",
+    "target_weight":0.0,
+    "fundamental_score":7.0,
+    "trend_score":0.0,
+    "position_score":0.0,
+    "risk_penalty":0.0,
+    "reasons":"平均毛利率(0.0%)低于阈值(10.0%) | 资产负债率(89.9%)过高 | 基本面未达标",
+    "close":39.01,
+    "is_partial":false,
+    "tradable":true,
+    "risk_flags":[
+
+    ],
+    "fallback_action":null
+  }
+]

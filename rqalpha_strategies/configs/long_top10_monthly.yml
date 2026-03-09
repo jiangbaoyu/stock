@@ -1,0 +1,50 @@
+# rqalpha_strategies/configs/long_top10_monthly.yml
+
+base:
+  strategy_file: rqalpha_strategies/strategies/long_top10_monthly.py
+
+  start_date: 2026-01-01
+  end_date: 2026-02-04
+
+  frequency: 1d
+  run_type: b               # b=回测, p=模拟, r=实盘
+  # market: cn  # 某些版本可能不需要显式指定，或根据安装包决定
+  benchmark: 000300.XSHG
+
+  accounts:
+    stock: 1000000
+
+extra:
+  log_level: info
+  # 给策略传参（如 artifacts 路径、topN 等）
+  context_vars:
+    artifacts_root: reports
+    top_n: 10
+    rebalance_tradingday: 1
+    max_weight: 0.15
+    min_weight: 0.03
+    default_weight: 0.10
+    require_artifacts: false # 测试时容忍缺失
+
+mod:
+  sys_progress:
+    enabled: true
+
+  sys_simulation:
+    enabled: true
+    # match_engine 常见值 next_bar/current_bar
+    match_engine: current_bar
+    slippage: 0.0005
+
+  sys_transaction_cost:
+    enabled: true
+    commission_multiplier: 1.0
+
+  sys_risk:
+    enabled: true
+
+  sys_analyser:
+    enabled: true
+    plot: false
+    # 回测输出会由 analyser 记录并导出
+    output_file: rqalpha_strategies/reports/result.pkl
